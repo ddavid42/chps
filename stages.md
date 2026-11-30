@@ -71,6 +71,9 @@ recevrons de nouveaux sujets.
  * Université du Texas à El Paso (UTEP) - États-Unis
    + [Stages de recherche pour étudiantes et étudiants de M1/M2](https://www.christoph-lauter.org/internships/)
 
+ * ANITI - Toulouse
+   + [IA de confiance : Analyse chromatique et d'erreurs pour la certification de réseaux de neurones embarqués](https://perso.univ-perp.fr/ddefour/Doc/ANITI26_stage_analyse_chromatique.pdf)
+
 ## Liens vers les années précédentes
 
   * [Liste des offres 2025-2026](../stages2025)
