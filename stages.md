@@ -74,6 +74,9 @@ recevrons de nouveaux sujets.
  * ANITI - Toulouse
    + [IA de confiance : Analyse chromatique et d'erreurs pour la certification de réseaux de neurones embarqués](https://perso.univ-perp.fr/ddefour/Doc/ANITI26_stage_analyse_chromatique.pdf)
 
+ * UPVD - Perpignan
+   + [BIOMIA — Approches multiméthodes intégrant l’intelligence artificielle pour l’identification de biomarqueurs de multipollution en milieu aquatique.](https://perso.univ-perp.fr/ddefour/Doc/Sujet_Stage_ENVIA_BIOMIA_27.pdf)
+  
 ## Liens vers les années précédentes
 
   * [Liste des offres 2025-2026](../stages2025)
